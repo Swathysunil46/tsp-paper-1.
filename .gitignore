@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.codex-pptx-build/
+.codex-pptx-output/
+data/
+artifacts/
+logs/
+tmp/
+.env
+.env.*
+!.env.example
+*.py[cod]

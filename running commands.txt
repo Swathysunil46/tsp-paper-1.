@@ -1,0 +1,5 @@
+# Run these commands from the IDS project folder.
+.\.venv\Scripts\Activate.ps1
+
+.\.venv\Scripts\python.exe -c "import json; d=json.load(open('artifacts/cicids17/metrics.json')); [print(f'{m}: OA={v["OA"]:.4f}') for m,v in d.items()]"
+.\.venv\Scripts\python.exe -m streamlit run app\streamlit_app.py
